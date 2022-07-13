@@ -1,1 +1,1 @@
-Fill Later
+![System structure](https://user-images.githubusercontent.com/47202478/178662414-38d26d93-81fc-4f73-ade4-843107545028.png)
